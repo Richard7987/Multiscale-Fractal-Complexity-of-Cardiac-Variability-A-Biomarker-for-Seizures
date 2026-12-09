@@ -90,7 +90,7 @@ If you use this software in a research article, please cite it as:
 > *Fractal-HRV-Analyzer: A Multiscale Software Framework to Analyze Seizures via Chaos Game Mapping*
 Patiño-Chavez AR, Aguirre-Cruz G, Mateos-Salgado EL, Quiroz-González S, Menendez-Conde F and Rodriguez-Torres EE (2026) Fractal-HRV-analyzer: a multiscale software framework to analyze seizures via chaos game mapping. Front. Signal Process. 6:1973149. doi: 10.3389/frsip.2026.1973149
 
-[**If your article is published**, update the citation to the final journal format.](https://www.frontiersin.org/journals/signal-processing/articles/10.3389/frsip.2026.1973149/full?utm_source=F-NTF&utm_medium=EMLX&utm_campaign=PRD_FEOPS_20170000_ARTICLE)
+(https://www.frontiersin.org/journals/signal-processing/articles/10.3389/frsip.2026.1973149/full?utm_source=F-NTF&utm_medium=EMLX&utm_campaign=PRD_FEOPS_20170000_ARTICLE)
 
 analisisenales. (2026). Erikart18/Multiscale-Fractal-Complexity-of-Cardiac-Variability-A-Predictive-Biomarker-for-Seizures: Multiscale-Fractal-Complexity-of-Cardiac-Variability-A-Biomarker-for-Seizures (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24317321
 
