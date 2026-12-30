@@ -37,8 +37,12 @@ The [guide](docs/guide.md) covers the method, settings, statistics, input format
 
 ## Credits
 
-Original work by Alma Rocío Patiño-Chávez, Gael Aguirre-Cruz, Erik Leonardo Mateos-Salgado, Salvador Quiroz-González, Federico Menéndez-Conde Lara and Erika Elizabeth Rodríguez-Torres ([analisisenales](https://github.com/analisisenales/Multiscale-Fractal-Complexity-of-Cardiac-Variability-A-Biomarker-for-Seizures)). This fork is maintained separately while they prepare their paper. If you use it, please cite:
+Original work by Alma Rocío Patiño-Chávez, Gael Aguirre-Cruz, Erik Leonardo Mateos-Salgado, Salvador Quiroz-González, Federico Menéndez-Conde Lara and Erika Elizabeth Rodríguez-Torres ([analisisenales](https://github.com/analisisenales/Multiscale-Fractal-Complexity-of-Cardiac-Variability-A-Biomarker-for-Seizures)). This fork is maintained separately. If you use it, please cite the article:
 
-> Patiño-Chávez, A. R., Aguirre-Cruz, G., Mateos-Salgado, E. L., Quiroz-González, S., Menéndez-Conde Lara, F., & Rodríguez-Torres, E. E. *Fractal-HRV-Analyzer: A Multiscale Software Framework to Analyze Seizures via Chaos Game Mapping.*
+> Patiño-Chávez, A. R., Aguirre-Cruz, G., Mateos-Salgado, E. L., Quiroz-González, S., Menéndez-Conde, F., & Rodríguez-Torres, E. E. (2026). Fractal-HRV-analyzer: a multiscale software framework to analyze seizures via chaos game mapping. *Frontiers in Signal Processing*, 6, 1973149. https://doi.org/10.3389/frsip.2026.1973149
+
+and the original software:
+
+> analisisenales. (2026). *Multiscale-Fractal-Complexity-of-Cardiac-Variability-A-Biomarker-for-Seizures* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24317321
 
 MIT License.
